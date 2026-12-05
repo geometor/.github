@@ -10,7 +10,7 @@
 
 ### *Exploring the architecture of all that is*
 
-[**geometor.com**](https://geometor.com) · [**All Books & Catalogs →**](https://geometor.com/books/) · [**61-Repo Atlas**](https://geometor.com/projects/) · [**YouTube (`@geometor`)**](https://www.youtube.com/@geometor) · [**Discussions**](https://github.com/orgs/geometor/discussions) · [**phi ARCHITECT**](https://github.com/phiarchitect)
+[**geometor.com**](https://geometor.com) · [**All Books & Catalogs →**](https://geometor.com/books/) · [**65-Repo Atlas**](https://geometor.com/projects/) · [**YouTube (`@geometor`)**](https://www.youtube.com/@geometor) · [**Discussions**](https://github.com/orgs/geometor/discussions) · [**phi ARCHITECT**](https://github.com/phiarchitect)
 
 </div>
 
@@ -22,12 +22,12 @@ Geometry is humanity's most concise language for documenting nature, proportion,
 
 $$\phi = \frac{1 + \sqrt{5}}{2}$$
 
-Across **61 interconnected repositories**, **GEOMETOR** builds a **semantic digital archive** that liberates 2,400 years of classical geometry, projective synthesis, botanical morphogenesis, epistemological philosophy, and machine reasoning from isolated print bounds into **one consistent, executable symbolic grammar**:
+Across **65 interconnected repositories**, **GEOMETOR** builds a **semantic digital archive** that liberates 2,400 years of classical geometry, projective synthesis, botanical morphogenesis, epistemological philosophy, and machine reasoning from isolated print bounds into **one consistent, executable symbolic grammar**:
 
 - **74 Scholarly Book Codices (*39 Authors*)**: Multi-track critical editions of foundational public-domain treatises (*Greek, Latin, Italian, German, French, and English*) backed by **8,400+ primary-source folio scans** and calibrated `.euclid-graphic` vector figures.
-- **11 Mathematical Catalogs**: One-item-per-page symbolic compendia documenting classical dependency graphs, triangle centers, rational trigonometry laws, 3D polyhedra, golden ratio constructions, Fibonacci identities, and theorem-proving engines.
+- **13 Mathematical Catalogs**: One-item-per-page symbolic compendia documenting classical dependency graphs, triangle centers, triangle cubics, rational trigonometry laws, 3D polyhedra, golden ratio constructions, Fibonacci identities, geometric orders, and theorem-proving engines.
 
-> **Explore the Online Archive**: Browse all **74 Book Codices** and **11 Mathematical Catalogs** at [**geometor.com/books/**](https://geometor.com/books/) — or filter repositories on GitHub by topic: [**`books`**](https://github.com/orgs/geometor/repositories?q=topic%3Abooks) · [**`catalogs`**](https://github.com/orgs/geometor/repositories?q=topic%3Acatalogs) · [**`people`**](https://github.com/orgs/geometor/repositories?q=topic%3Apeople) · [**`modules`**](https://github.com/orgs/geometor/repositories?q=topic%3Amodules)
+> **Explore the Online Archive**: Browse all **74 Book Codices** and **13 Mathematical Catalogs** at [**geometor.com/books/**](https://geometor.com/books/) — or filter repositories on GitHub by topic: [**`books`**](https://github.com/orgs/geometor/repositories?q=topic%3Abooks) · [**`catalogs`**](https://github.com/orgs/geometor/repositories?q=topic%3Acatalogs) · [**`people`**](https://github.com/orgs/geometor/repositories?q=topic%3Apeople) · [**`modules`**](https://github.com/orgs/geometor/repositories?q=topic%3Amodules)
 
 ---
 
@@ -55,6 +55,7 @@ Across **61 interconnected repositories**, **GEOMETOR** builds a **semantic digi
 | **[`fundamentals`](https://github.com/geometor/fundamentals)** | **The Fred W. Seelig Constructive Archive** — **55 foundational topics** (`F.1`–`F.55`), **353 manuscript folios**, and **59 spreadsheets** uniting triangle concurrency, harmonic duality, and Conway notation. | [**Explore Archive →**](https://geometor.github.io/fundamentals/topics/) |
 | **[`knott`](https://github.com/geometor/knott)** · **[`huntley`](https://github.com/geometor/huntley)** · **[`livio`](https://github.com/geometor/livio)** · **[`posamentier`](https://github.com/geometor/posamentier)** | **Fibonacci & Golden Ratio Catalog Suite** — Four complementary symbolic catalogs covering Fibonacci/Lucas identities, Wythoff's Nim, *spira mirabilis* gnomons, circle-chord $\phi$ constructions, and historical myth triage. | [Knott](https://geometor.github.io/knott/catalog/) · [Huntley](https://geometor.github.io/huntley/catalog/) · [Livio](https://geometor.github.io/livio/catalog/) · [Posamentier](https://geometor.github.io/posamentier/catalog/) |
 | **[`codes`](https://github.com/geometor/codes)** | **Geometric Computing & Theorem-Proving Engines** — Architectural catalog and Rosetta comparisons across *GeoCoq*, *JGEX* (Area & Full-Angle Methods), *GeoGebra Discovery*, *SymPy*, and *CGAL*. | [**Browse Engines →**](https://geometor.github.io/codes/systems/) |
+| **[`orders`](https://github.com/geometor/orders)** | **Geometric Orders (*Orders Protocol v1.0*)** — Exact symbolic `SymPy` & `geometor.model` canons of deductive, proportional (root-rectangle & golden ladders), symmetry/polyhedral, and constructive hierarchies linking the five-organization `orders` network. | [**Explore Orders →**](https://geometor.github.io/orders/) |
 
 ---
 
@@ -86,8 +87,8 @@ Selected cornerstone codices from our **39-author, 74-book** Digital Scriptorium
 
 ## Explore, Watch & Connect
 
-- **Complete Books & Catalogs Directory**: [**geometor.com/books/**](https://geometor.com/books/) — Direct links to all **74 Book Codices**, **39 Author Scriptoria**, and **11 Mathematical Catalogs**.
-- **Central Portal & 61-Repository Atlas**: [**geometor.com**](https://geometor.com) · [**geometor.com/projects/**](https://geometor.com/projects/) · [**Digital Scriptorium Press**](https://geometor.github.io/press/)
+- **Complete Books & Catalogs Directory**: [**geometor.com/books/**](https://geometor.com/books/) — Direct links to all **74 Book Codices**, **39 Author Scriptoria**, and **13 Mathematical Catalogs**.
+- **Central Portal & 65-Repository Atlas**: [**geometor.com**](https://geometor.com) · [**geometor.com/projects/**](https://geometor.com/projects/) · [**Digital Scriptorium Press**](https://geometor.github.io/press/)
 - **YouTube (`@geometor`)**: [**youtube.com/@geometor**](https://www.youtube.com/@geometor) — Over **135 dual-format `2560×1440` QHD propositions and vertical Shorts** with pure-interval harmonic cues:
   - [Euclid's *Elements* (G-Index Full Propositions)](https://www.youtube.com/playlist?list=PLUXlBs_QySgw) · [Vertical Shorts](https://www.youtube.com/playlist?list=PLTJvna-1hErU)
   - [*Encyclopedia of Triangle Centers* (`ETC` QHD Series)](https://www.youtube.com/playlist?list=PLKVZJpKGr5zc) · [Vertical Shorts](https://www.youtube.com/playlist?list=PLAvFHUDlqyAw)
