@@ -10,7 +10,7 @@
 
 ### *Exploring the architecture of all that is*
 
-[**geometor.com**](https://geometor.com) · [**All Books & Catalogs →**](https://geometor.com/books/) · [**64-Repo Atlas**](https://geometor.com/projects/) · [**YouTube (`@geometor`)**](https://www.youtube.com/@geometor) · [**Discussions**](https://github.com/orgs/geometor/discussions) · [**phi ARCHITECT**](https://github.com/phiarchitect)
+[**geometor.com**](https://geometor.com) · [**All Books & Catalogs →**](https://geometor.com/books/) · [**64-Repo Atlas**](https://geometor.com/projects/) · [**YouTube (`@geometor`)**](https://www.youtube.com/@geometor) · [**Issues**](https://github.com/geometor/geometor.com/issues) · [**phi ARCHITECT**](https://github.com/phiarchitect)
 
 </div>
 
@@ -92,7 +92,7 @@ Selected cornerstone codices from our **39-author, 74-book** Digital Scriptorium
 - **YouTube (`@geometor`)**: [**youtube.com/@geometor**](https://www.youtube.com/@geometor) — Over **135 dual-format `2560×1440` QHD propositions and vertical Shorts** with pure-interval harmonic cues:
   - [Euclid's *Elements* (G-Index Full Propositions)](https://www.youtube.com/playlist?list=PLUXlBs_QySgw) · [Vertical Shorts](https://www.youtube.com/playlist?list=PLTJvna-1hErU)
   - [*Encyclopedia of Triangle Centers* (`ETC` QHD Series)](https://www.youtube.com/playlist?list=PLKVZJpKGr5zc) · [Vertical Shorts](https://www.youtube.com/playlist?list=PLAvFHUDlqyAw)
-- **Community**: Share constructions, translations, and questions in [**GitHub Discussions**](https://github.com/orgs/geometor/discussions).
+- **Community**: Share constructions, translations, and questions via [**GitHub Issues**](https://github.com/geometor/geometor.com/issues).
 
 <div align="center">
 <sub>Led by <a href="https://github.com/phiarchitect"><strong>phi ARCHITECT</strong></a> · Published with <a href="https://github.com/photon-platform/publish"><strong>PHOTON publish</strong></a> · MIT Licensed</sub>
